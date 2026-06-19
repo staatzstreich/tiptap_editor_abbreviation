@@ -1,0 +1,11 @@
+/**
+ * Abbr.css
+ * Styling of <abbr> in the TipTap RTE editor (via contentCss).
+ */
+
+abbr {
+    text-decoration: underline dotted;
+    cursor: help;
+    border-bottom: 1px dotted currentColor;
+    color: inherit;
+}

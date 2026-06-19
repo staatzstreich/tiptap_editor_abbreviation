@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext"
+          original="EXT:tiptap_editor_abbreviation/Resources/Private/Language/locallang.xlf">
+        <body>
+            <trans-unit id="toolbar.label">
+                <source>Abbreviation (abbr)</source>
+            </trans-unit>
+            <trans-unit id="dialog.title.add">
+                <source>Add abbreviation</source>
+            </trans-unit>
+            <trans-unit id="dialog.title.edit">
+                <source>Edit abbreviation</source>
+            </trans-unit>
+            <trans-unit id="dialog.label">
+                <source>Meaning of the abbreviation (title attribute)</source>
+            </trans-unit>
+            <trans-unit id="dialog.placeholder">
+                <source>e.g. HyperText Markup Language</source>
+            </trans-unit>
+            <trans-unit id="dialog.button.save">
+                <source>Save</source>
+            </trans-unit>
+            <trans-unit id="dialog.button.cancel">
+                <source>Cancel</source>
+            </trans-unit>
+            <trans-unit id="dialog.button.remove">
+                <source>Remove</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
